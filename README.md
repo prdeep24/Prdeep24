@@ -1,8 +1,16 @@
-- 👋 Hi, I’m Pardeep
-- 👀 I’m interested in Computer World <Cyber> 
-- 🌱 I’m currently learning ...
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me ---- <0101.pardeep> ---- instagram
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+# Hi, I'm Pardeep Kumar 👋
 
+### Software Engineer | Python Backend Development
+
+I build software, explore backend technologies, and enjoy solving real-world problems through code.
+
+- 💻 Focus: Software Engineering & Python Backend Development
+- 🐍 Programming: Python
+- ⚙️ Interests: Backend Systems, REST APIs, Database Design
+- 🛠️ Tools: Git, GitHub, Linux
+- 🏆 Achievement: Top 1% Globally on TryHackMe
+- 🌐 Portfolio: [pardeep.org](https://pardeep.org)
+
+### Connect With Me
+
+[LinkedIn](https://www.linkedin.com/in/prdeep/) · [Portfolio](https://pardeep.org)
